@@ -1,0 +1,9 @@
+{
+  "name": "곳간",
+  "short_name": "곳간",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f2",
+  "theme_color": "#1f4a42",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
